@@ -22,6 +22,7 @@ UNIWatchMate智能手表的接口框架，负责与手表设备通信等功能�
  4. 主要framework相关说明
   - UNIWatchMate.framework：接口层api，应用调用的是此接口层
   - SJWatchLib.framework：绅聚设备对UNIWatchMate.framework接口层的实现
+  - h264encoder.framework：用于拍照视频预览时的视频编码
  5. Sample里面没有展示的功能，都是不可用状态
 
 # 注意事项
@@ -45,5 +46,6 @@ UNIWatchMate智能手表的接口框架，负责与手表设备通信等功能�
  4. 主要framework相关说明
   - UNIWatchMate.framework：接口层api，应用调用的是此接口层
   - SJWatchLib.framework：绅聚设备对UNIWatchMate.framework接口层的实现
+  - h264encoder.framework：用于拍照视频预览时的视频编码
  5. Sample里面没有展示的功能，都是不可用状态
 
