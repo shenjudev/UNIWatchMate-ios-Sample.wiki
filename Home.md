@@ -1,8 +1,8 @@
 # UNIWatchMate
-UNIWatchMate智能手表的接口框架，负责与手表设备通信等功能的封装，向上提供给App操作智能手表的相关接口，向下可以对接其他手表的SDK。
+Interface framework of UNIWatchMate smartwatch, responsible for encapsulating functions such as communication with watch devices, providing related interfaces for App operations on smartwatches upward, and can interface with other watches' SDK downward.
 
-# 安装
-1. 以 `pod` 方式引入三方库时，由于 `SJWatchLib` 引用了 `RXSwift`，在 `Debug` 模式运行 demo 时会崩溃。请参照 demo 中的 `Podfile`，需要添加如下代码：
+# Installation
+1. When importing third-party libraries via `pod`, since `SJWatchLib` references `RXSwift`, running the demo in `Debug` mode will crash. Please refer to the `Podfile` in the demo, and add the following code:
 ```
     post_install do |installer|
       installer.pods_project.targets.each do |target|
@@ -13,17 +13,16 @@ UNIWatchMate智能手表的接口框架，负责与手表设备通信等功能�
         end
       end
     end
- ```
- 2. `opencv2.framework` 需要从 opencv 官网下载，建议支持版本为 3.4.13 及以上。  
-   下载地址:  
-     - https://opencv.org/releases/  
-     - https://frame-public.oss-cn-beijing.aliyuncs.com/shenju/opencv2.framework/opencv2.framework.zip  
+```
+2. `opencv2.framework` needs to be downloaded from the official opencv website, recommended version is 3.4.13 or above.
+   Download links:
+     - https://opencv.org/releases/
+     - https://frame-public.oss-cn-beijing.aliyuncs.com/shenju/opencv2.framework/opencv2.framework.zip
 
-# 注意事项 
- 1. demo和framework均不支持模拟器，请使用手机调试
- 2. 主要framework相关说明
-  - UNIWatchMate.framework：接口层api，应用调用的是此接口层
-  - SJWatchLib.framework：绅聚设备对UNIWatchMate.framework接口层的实现
-  - h264encoder.framework：用于拍照视频预览时的视频编码
- 3. Sample里面没有展示的功能，都是不可用状态
-
+# Precautions
+1. Neither the demo nor the framework supports simulators, please use a mobile phone for debugging.
+2. Main framework-related instructions.
+   - UNIWatchMate.framework: Interface layer API, this is the interface layer called by the application.
+   - SJWatchLib.framework: Gentlemen's aggregation device implementation of the UNIWatchMate.framework interface layer.
+   - h264encoder.framework: Used for video encoding during photo and video preview.
+3. Features not shown in the Sample are in an unavailable state.
