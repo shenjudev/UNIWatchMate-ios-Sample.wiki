@@ -3,7 +3,7 @@ Interface framework of UNIWatchMate smartwatch, responsible for encapsulating fu
 
 # Installation
 1. When importing third-party libraries via `pod`, since `SJWatchLib` references `RXSwift`, running the demo in `Debug` mode will crash. Please refer to the `Podfile` in the demo, and add the following code:
-```
+```objective-c
     post_install do |installer|
       installer.pods_project.targets.each do |target|
         target.build_configurations.each do |config|
