@@ -1,23 +1,24 @@
 # UNIWatchMate
 Interface framework of UNIWatchMate smartwatch, responsible for encapsulating functions such as communication with watch devices, providing related interfaces for App operations on smartwatches upward, and can interface with other watches' SDK downward.
 
+#### The sdk needs to work with xcode15.3
+
 # Installation
 1. When importing third-party libraries via `pod`, since `SJWatchLib` references `RXSwift`, running the demo in `Debug` mode will crash. Please refer to the `Podfile` in the demo, and add the following code:
 ```objective-c
-    post_install do |installer|
-      installer.pods_project.targets.each do |target|
-        target.build_configurations.each do |config|
-          if config.name == "Debug"
-            config.build_settings['SWIFT_ACTIVE_COMPILATION_CONDITIONS'] = []
-          end
-        end
+   post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0'
+      config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+      if config.name == "Debug"
+        config.build_settings['SWIFT_ACTIVE_COMPILATION_CONDITIONS'] = []
       end
     end
+  end
+end
 ```
-2. `opencv2.framework` needs to be downloaded from the official opencv website, recommended version is 3.4.13 or above.
-   Download links:
-     - https://opencv.org/releases/
-     - https://frame-public.oss-cn-beijing.aliyuncs.com/shenju/opencv2.framework/opencv2.framework.zip
+
 
 # Precautions
 1. Neither the demo nor the framework supports simulators, please use a mobile phone for debugging.
