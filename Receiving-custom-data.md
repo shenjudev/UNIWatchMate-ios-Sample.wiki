@@ -13,10 +13,11 @@
 ...
 @end
 
+// 使用示例
 Use Case:
 
 @interface ViewController ()<WMCustomDataDelegate>
-```
+
 
 @property (nonatomic, strong) WMPeripheral *watch;
 
@@ -33,3 +34,4 @@ Use Case:
 }
 
 @end
+```
