@@ -1,3 +1,4 @@
+```
 @protocol WMCustomDataDelegate <NSObject>
 
 // 接收到自定义数据回调（Receive custom data callback）
@@ -15,6 +16,7 @@
 Use Case:
 
 @interface ViewController ()<WMCustomDataDelegate>
+```
 
 @property (nonatomic, strong) WMPeripheral *watch;
 
